@@ -1,0 +1,11 @@
+description,category,severity,priority
+Application crashes on login,Application Issue,High,P1
+System throws error while saving,Application Issue,High,P1
+Page loads very slowly,Performance Issue,Medium,P2
+High memory usage detected,Performance Issue,Medium,P2
+Button not aligned properly,UI Issue,Low,P3
+Text overlapping in dashboard,UI Issue,Low,P3
+Unable to upload file,Application Issue,High,P1
+Search feature slow,Performance Issue,Medium,P2
+Color mismatch in settings,UI Issue,Low,P3
+Server timeout error,Application Issue,High,P1
